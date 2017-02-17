@@ -8,5 +8,6 @@ Todos los derechos reservados a éste debate y su autor:
 http://foros.consultoria-sap.com/t/... (poner enlace del debate en el foro si existiese)
 Autor: @nombre-de-usuario  (poner el usuario que creó el código originalmente).
 ---
+```
 
-Luego de estas lineas, hay que explicar brevemente qué es el código, para qué sirve, etc...
+Luego de estas líneas, hay que explicar brevemente qué es el código, para qué sirve, etc...
