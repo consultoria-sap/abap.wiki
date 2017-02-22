@@ -1,1 +1,1 @@
-Copyright © 2008-2017 Consultoria-SAP.com
+<div style="align:center;">Copyright © 2008-2017 Consultoria-SAP.com</div>
