@@ -12,3 +12,5 @@ Si bajas un desarrollo y no funciona, puedes abrir un [ISSUE (reporte de error)]
 Ejemplo: "FTP desde ABAP" está bajo la carpeta "FTP".
 * La carpeta nueva, debe almacenar los códigos y tener un archivo denominado "readme.md" con el siguiente [formato y estructura](https://github.com/SidVal/ABAP/wiki/Formato-readme.md).
 * La **nomenclatura del nombre** del archivo de códigos es la siguiente: `Znombre.abap`
+
+## [Cómo crear o subir código nuevo](https://github.com/SidVal/ABAP/wiki/C%C3%B3mo-cargar-un-c%C3%B3digo-nuevo)
