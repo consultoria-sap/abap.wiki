@@ -14,3 +14,4 @@ Ejemplo: "FTP desde ABAP" está bajo la carpeta "FTP".
 * La **nomenclatura del nombre** del archivo de códigos es la siguiente: `Znombre.abap`
 
 ## [Cómo crear o subir código nuevo](https://github.com/SidVal/ABAP/wiki/C%C3%B3mo-cargar-un-c%C3%B3digo-nuevo)
+## Curso SAP ABAP inicial (by Consultoria-SAP.com)
