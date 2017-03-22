@@ -19,6 +19,8 @@ Ejemplo:
 
 Se recomienda que el primer archivo que creemos sea un **readme.md** (o leeme.txt si no quieren poner formato).
 
+[**Ver formato a usar para el archivo readme**](https://github.com/SidVal/ABAP/wiki/Formato-readme.md)
+
 ### Cómo subir el código (guardar el archivo que creamos)
 
 Una vez que terminamos de editar el código, presionamos "Propose new file"
