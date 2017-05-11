@@ -4,8 +4,7 @@ A continuación te explicaré paso a paso cómo cargar nuevo código correctamen
 
 ## Primero
 
-* Seleccionamos el root (la base del repositorio de códigos): https://github.com/SidVal/ABAP/tree/master/codigos
-* Hacemos clic en el botón "[Create new file](https://github.com/SidVal/ABAP/new/master)"
+* Hacemos clic en el botón "[Create new file](https://github.com/SidVal/ABAP/new/master/codigos)" del repositorio de códigos
 * Aparecerá un aviso que indica: 
 > You’re creating a file in a project you don’t have write access to. We’ve created a fork of this project for you to commit your proposed changes to. Submitting a change will create the file in a new branch in your fork, so you can send a pull request.
 * Ignoraremos el aviso, después les explicaré qué significa en otro documento.
