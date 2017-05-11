@@ -6,6 +6,7 @@ A continuación te explicaré paso a paso cómo cargar nuevo código correctamen
 
 * Hacemos clic en el botón "[Create new file](https://github.com/SidVal/ABAP/new/master/codigos)" del repositorio de códigos
 * Completamos primero con el nombre de la carpeta nueva, luego el archivo readme.md como indicamos:
+
 ![Nuevo archivo en un repositorio](https://raw.githubusercontent.com/SidVal/ABAP/master/img/new-file.jpg)
 
 ## Cómo crear la carpeta y colocar código dentro
