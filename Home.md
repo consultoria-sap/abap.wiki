@@ -17,6 +17,6 @@ Ejemplo: "FTP desde ABAP" está bajo la carpeta "FTP".
 
 Explicación paso a paso sobre cómo cargar tus códigos ABAP a este repositorio libre.
 
-## [Curso SAP ABAP para principiantes](http://www.consultoria-sap.com/2017/03/curso-inicial-sap-abap.html) 
+## [Curso SAP ABAP para principiantes](http://www.consultoria-sap.com/p/cursos-sap.html) 
 
 Lanzamiento del curso inicial de programación SAP.
