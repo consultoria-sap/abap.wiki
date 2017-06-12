@@ -4,9 +4,10 @@ Este archivo, contendrá la información de por qué existe ese repositorio, qu�
 Debe empezar con este formato:
 ```
 ---
-Todos los derechos reservados a éste debate y su autor:
-Autor: @nombre-de-usuario  (poner el usuario que creó el código originalmente).
+Todos los derechos reservados a éste debate y sus autores
+Autor/es: @nombre-de-usuario  (puede haber más de un autor en código).
 ---
+
 http://foros.consultoria-sap.com/t/... (poner enlace del debate en el foro si existiese)
 
 Descripción del tema
