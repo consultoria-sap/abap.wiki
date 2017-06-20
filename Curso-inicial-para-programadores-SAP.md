@@ -2,4 +2,4 @@ Hemos lanzado la inscripción para el curso online para iniciarse en el mundo de
 
 Más información aquí:
 
-http://www.consultoria-sap.com/2017/03/curso-inicial-sap-abap.html
+http://www.consultoria-sap.com/p/cursos-sap.html
