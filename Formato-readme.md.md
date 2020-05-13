@@ -9,14 +9,14 @@ Autor/es: @nombre-de-usuario  (puede haber más de un autor en código).
 carpeta: true
 ---
 
-http://foros.consultoria-sap.com/t/... (poner enlace del debate en el foro si existiese)
+https://foros.consultoria-sap.com/t/... (poner enlace del debate en el foro si existiese)
 
 Descripción del tema, qué hace el código etc.
 
 
 ***
 
-Copyright © 2008-2018 - [www.Consultoria-SAP.com](http://www.Consultoria-SAP.com)
+Copyright © 2008-2020 - [www.Consultoria-SAP.com](https://www.Consultoria-SAP.com)
 
 
 ```
