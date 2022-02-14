@@ -1,1 +1,1 @@
-Copyright © 2008-2020 - [www.Consultoria-SAP.com](https://www.Consultoria-SAP.com)
+Copyright © 2008-2022 - [www.Consultoria-SAP.com](https://www.Consultoria-SAP.com)
