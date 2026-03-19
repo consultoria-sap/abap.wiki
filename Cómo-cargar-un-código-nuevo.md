@@ -4,16 +4,17 @@ A continuación te explicaré paso a paso cómo cargar nuevo código correctamen
 
 ## Primero
 
-* Hacemos clic en el botón "[Create new file](https://github.com/SidVal/ABAP/new/master/codigos)" del repositorio de códigos
+* Hacemos clic en el botón "[Create new file](https://github.com/SidVal/ABAP/new/master/docs/codigos)" del repositorio de códigos
 * Completamos primero con el nombre de la carpeta nueva, luego el archivo readme.md como indicamos:
 
-![Nuevo archivo en un repositorio](https://raw.githubusercontent.com/SidVal/ABAP/master/img/new-file.jpg)
+![Nuevo archivo en un repositorio](https://consultoria-sap.github.io/abap/img/new-file.jpg)
 
 ## Cómo crear la carpeta y colocar código dentro
 
 Como les mostré en la imagen, cuando estamos creando un nuevo archivo, **tenemos la posibilidad de crear una nueva CARPETA en el repositorio**. Basta con poner el nombre y una barra `"/"`.
 Ejemplo:
-![Ejemplo de readme.md](https://raw.githubusercontent.com/SidVal/ABAP/master/img/readme.jpg)
+
+![Ejemplo de readme.md](https://consultoria-sap.github.io/abap/img/readme.jpg)
 
 Se recomienda que el primer archivo que creemos sea un **readme.md** (o leeme.txt si no quieren poner formato).
 
@@ -26,12 +27,14 @@ Tengamos en cuenta que el sistema nos da la posibilidad de agregarle un título 
 
 Cuando hacemos clic en **"Propose new file"**
 Aparecerá la siguiente pantalla:
-![Pull Request](https://raw.githubusercontent.com/SidVal/ABAP/master/img/pr.jpg)
+
+![Pull Request](https://consultoria-sap.github.io/abap/img/pr.jpg)
 
 Ahí, haremos clic en **"Create pull request"**
 Aparecerá la última pantalla:
-![Enviar pull request](https://raw.githubusercontent.com/SidVal/ABAP/master/img/enviar-pr.jpg)
+
+![Enviar pull request](https://consultoria-sap.github.io/abap/img/enviar-pr.jpg)
 
 ### Listo!
 
-Luego de ésto, una vez que presionamos el último botón "Create pull request" ya queda concluído el archivo, guardado y enviado al staff del repositorio para que lo aprueben y "unan" los cambios que has propuesto al repositorio.
+Luego de ésto, una vez que presionamos el último botón "Create pull request" ya queda concluido el archivo, guardado y enviado al staff del repositorio para que lo aprueben y "unan" los cambios que has propuesto al repositorio.
