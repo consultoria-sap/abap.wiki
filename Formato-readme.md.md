@@ -4,19 +4,26 @@ Este archivo, contendrá la información de por qué existe ese repositorio, qu�
 Debe empezar con este formato:
 ```
 ---
-Nota: Todos los derechos reservados a éste debate y sus autores
-Autor/es: @nombre-de-usuario  (puede haber más de un autor en código).
-carpeta: true
+title: "titulo del documento"
+description: "descripción corta que explique qué es, para qué, etc."
+fuente: ""
 ---
 
-https://foros.consultoria-sap.com/t/... (poner enlace del debate en el foro si existiese)
+# Titulo
 
 Descripción del tema, qué hace el código etc.
 
+## Fuente
+
+> https://foros.consultoria-sap.com/t/... (poner enlace del debate en el foro si existiese)
+
+## Código
+
+Otro contenido...
 
 ***
 
-Copyright © 2008-2022 - [www.Consultoria-SAP.com](https://www.Consultoria-SAP.com)
+Copyright © 2008-2026 - [www.Consultoria-SAP.com](https://www.Consultoria-SAP.com)
 
 
 ```
